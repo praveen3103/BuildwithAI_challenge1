@@ -1,0 +1,6 @@
+{
+  "name": "Cricket Coach Sim 2026",
+  "description": "A cricket coaching simulator dashboard with live match stats, bowling rotation, and momentum gauges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
